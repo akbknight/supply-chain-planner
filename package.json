@@ -1,18 +1,14 @@
 {
   "name": "supply-chain-planner",
-  "version": "1.0.0",
-  "description": "Diplomatic Mission Supply Chain & Scenario Planner",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Simulates a stock room day by day to find out when to order more",
   "scripts": {
-    "test": "node tests/test_eoq.cjs && node tests/test_simulation.cjs && node tests/test_browser_parity.cjs",
-    "test:browser": "node tests/test_browser_smoke.cjs"
+    "test": "node --test",
+    "compare": "node scripts/compare.js",
+    "start": "npx --yes serve ."
   },
-  "keywords": [
-    "supply-chain",
-    "eoq",
-    "inventory",
-    "scenario-planning",
-    "logistics"
-  ],
   "author": "Akshay Kumar",
-  "license": "MIT"
+  "license": "MIT",
+  "engines": { "node": ">=20" }
 }

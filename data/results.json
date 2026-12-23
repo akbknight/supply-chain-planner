@@ -1,0 +1,211 @@
+{
+ "years": 2000,
+ "safeMeans": 0.95,
+ "items": [
+  {
+   "name": "Office supplies",
+   "use": 18,
+   "wait": 7,
+   "price": 12,
+   "order": 523,
+   "first": {
+    "reorder": 120,
+    "empty": 16.7,
+    "clean": 0,
+    "value": 2943
+   },
+   "average": {
+    "reorder": 126,
+    "empty": 13,
+    "clean": 0,
+    "value": 2996
+   },
+   "safe": {
+    "reorder": 170,
+    "empty": 0.1,
+    "clean": 0.95,
+    "value": 3489
+   }
+  },
+  {
+   "name": "IT equipment",
+   "use": 1.2,
+   "wait": 21,
+   "price": 850,
+   "order": 16,
+   "first": {
+    "reorder": 10,
+    "empty": 189,
+    "clean": 0,
+    "value": 3366
+   },
+   "average": {
+    "reorder": 26,
+    "empty": 32.1,
+    "clean": 0,
+    "value": 8402
+   },
+   "safe": {
+    "reorder": 42,
+    "empty": 0.1,
+    "clean": 0.96,
+    "value": 20503
+   }
+  },
+  {
+   "name": "Security gear",
+   "use": 2.8,
+   "wait": 14,
+   "price": 220,
+   "order": 48,
+   "first": {
+    "reorder": 30,
+    "empty": 74.5,
+    "clean": 0,
+    "value": 4191
+   },
+   "average": {
+    "reorder": 40,
+    "empty": 26.3,
+    "clean": 0,
+    "value": 5269
+   },
+   "safe": {
+    "reorder": 60,
+    "empty": 0.1,
+    "clean": 0.961,
+    "value": 9355
+   }
+  },
+  {
+   "name": "Medical supplies",
+   "use": 6.5,
+   "wait": 10,
+   "price": 45,
+   "order": 162,
+   "first": {
+    "reorder": 75,
+    "empty": 4.3,
+    "clean": 0.048,
+    "value": 3850
+   },
+   "average": {
+    "reorder": 65,
+    "empty": 16.5,
+    "clean": 0,
+    "value": 3486
+   },
+   "safe": {
+    "reorder": 92,
+    "empty": 0.1,
+    "clean": 0.956,
+    "value": 4597
+   }
+  },
+  {
+   "name": "Radios and phones",
+   "use": 0.4,
+   "wait": 28,
+   "price": 1200,
+   "order": 8,
+   "first": {
+    "reorder": 8,
+    "empty": 83,
+    "clean": 0,
+    "value": 4973
+   },
+   "average": {
+    "reorder": 12,
+    "empty": 34.2,
+    "clean": 0.004,
+    "value": 7016
+   },
+   "safe": {
+    "reorder": 22,
+    "empty": 0.2,
+    "clean": 0.972,
+    "value": 17899
+   }
+  },
+  {
+   "name": "Vehicle parts",
+   "use": 2.1,
+   "wait": 18,
+   "price": 380,
+   "order": 32,
+   "first": {
+    "reorder": 25,
+    "empty": 118.9,
+    "clean": 0,
+    "value": 4112
+   },
+   "average": {
+    "reorder": 38,
+    "empty": 27.2,
+    "clean": 0,
+    "value": 6683
+   },
+   "safe": {
+    "reorder": 58,
+    "empty": 0.1,
+    "clean": 0.958,
+    "value": 13160
+   }
+  },
+  {
+   "name": "Forms and stationery",
+   "use": 32,
+   "wait": 5,
+   "price": 3,
+   "order": 1395,
+   "first": {
+    "reorder": 200,
+    "empty": 0.6,
+    "clean": 0.551,
+    "value": 2165
+   },
+   "average": {
+    "reorder": 160,
+    "empty": 8.7,
+    "clean": 0,
+    "value": 2057
+   },
+   "safe": {
+    "reorder": 218,
+    "empty": 0.1,
+    "clean": 0.951,
+    "value": 2219
+   }
+  },
+  {
+   "name": "Building supplies",
+   "use": 11,
+   "wait": 8,
+   "price": 28,
+   "order": 268,
+   "first": {
+    "reorder": 100,
+    "empty": 4.7,
+    "clean": 0.014,
+    "value": 3830
+   },
+   "average": {
+    "reorder": 88,
+    "empty": 15.5,
+    "clean": 0,
+    "value": 3589
+   },
+   "safe": {
+    "reorder": 123,
+    "empty": 0.1,
+    "clean": 0.957,
+    "value": 4448
+   }
+  }
+ ],
+ "total": {
+  "first": 29430,
+  "average": 39498,
+  "safe": 75670
+ }
+}
