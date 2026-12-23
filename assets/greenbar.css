@@ -143,6 +143,7 @@ table.bars { width: 100%; border-collapse: collapse; font-size: 16px; line-heigh
   .top nav a:not(.keep) { display: none; }
   .gb { --gutter: 46px; } .gb-y { font-size: 13px; } .gb-tip { font-size: 14px; white-space: normal; max-width: 210px; }
   .bars th { white-space: normal; width: 42%; }
+  table.sheet { font-size: 15.5px; line-height: 21px; } .sheet th, .sheet td { padding: 8px; } .sheet thead th { font-size: 14px; line-height: 18px; }
   .facts { gap: 20px 40px; } .facts dd { font-size: 34px; line-height: 38px; }
   .seg { display: flex; flex-wrap: wrap; } .seg button { flex: 1 1 auto; }
   .controls .field { width: 100%; }
