@@ -48,11 +48,11 @@
   }
 
   /* One year. Every evening: if what's on the shelf plus what's on the way is at or below the reorder point, order.
-     Requests that meet an empty shelf are lost, nobody waits for them. Half a year runs first without counting, so the
-     year doesn't depend on how full the shelf was at the start. */
+     Requests that meet an empty shelf are lost, nobody waits for them. The shelf starts at a random height and
+     half a year runs first without counting, so the year doesn't depend on the start. */
   function year(item, { reorder, demand = 1, late = 0, seed = 1, trace = false }) {
     const next = random(seed), table = upTo(item.use * demand), wait = item.wait + late;
-    let shelf = reorder + item.order, onTheWay = 0, empty = 0, missed = 0, orders = 0, total = 0, days = trace ? [] : null;
+    let shelf = reorder + 1 + Math.floor(next() * item.order), onTheWay = 0, empty = 0, missed = 0, orders = 0, total = 0, days = trace ? [] : null;
     const arrives = new Map();
     for (let d = -WARM_UP; d < DAYS; d += 1) {
       const delivery = arrives.get(d) || 0;

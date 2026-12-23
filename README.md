@@ -6,8 +6,8 @@ Ordering in time for average use sounds right. In 2,000 simulated years it leave
 
 ## What I found
 
-- In my first version four of the eight reorder points were lower than what people use while they wait for a delivery. The worst shelf was empty 189 days a year.
-- Four cheap supplies cost $2,625 more on the shelf in total to almost never run out. The four expensive ones cost $33,547. Make the cheap ones safe and think about the others.
+- In my first version five of the eight reorder points were lower than what people use while they wait for a delivery. The worst shelf was empty 188 days a year.
+- Four cheap supplies cost $2,580 more on the shelf in total to almost never run out. The four expensive ones cost $33,559. Make the cheap ones safe and think about the others.
 
 Safe means at least 95 of 100 years without running out.
 

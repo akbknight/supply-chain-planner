@@ -42,7 +42,10 @@ test("safe means 95 of 100 years, and one less isn't enough", () => {
   }
 });
 
-test("four of the first eight reorder points didn't cover average use", () => assert.equal(S.ITEMS.filter((i) => i.first < i.use * i.wait).length, 4));
+test("five of the first eight reorder points didn't cover average use", () => {
+  assert.equal(S.ITEMS.filter((i) => i.first < i.use * i.wait).length, 5);
+  assert.ok(page.includes("Five of my first eight"));
+});
 
 test("the numbers in the text are the numbers in the results", () => {
   const extra = results.items.map((r) => r.safe.value - r.average.value).sort((a, b) => a - b), sum = (l) => l.reduce((a, b) => a + b);
